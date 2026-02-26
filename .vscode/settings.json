@@ -1,0 +1,39 @@
+{
+    "intelephense.phpdoc.functionTemplate": {
+
+
+        "summary": "$1",
+        "tags": [
+            "@param ${1:$SYMBOL_TYPE} $SYMBOL_NAME $2",
+            "@return ${1:$SYMBOL_TYPE} $2",
+            "@throws ${1:$SYMBOL_TYPE} $2"
+        ]
+    },
+    "intelephense.phpdoc.propertyTemplate": {
+
+        "summary": "$1",
+        "tags": [
+            "@var ${1:$SYMBOL_TYPE}"
+        ]
+    },
+    "intelephense.phpdoc.classTemplate": {
+
+        "summary": "$1",
+        "tags": [
+            "@package ${1:$SYMBOL_NAMESPACE}"
+        ]
+    },
+    
+    "intelephense.environment.includePaths": [
+        "C:\\Xampp\\htdocs\\ecommerce\\",
+        "C:\\Xampp\\php\\pear\\"
+    ],
+
+    "intelephense.files.associations": [
+        "*.php",
+        "*.phtml"
+    ],
+
+    "intelephense.diagnostics.enable": true,
+    "intelephense.environment.phpVersion": "8.2"
+}
